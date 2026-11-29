@@ -1,19 +1,13 @@
 {
   "total": 456,
-  "checked": 25,
-  "due": 25,
+  "checked": 6,
+  "due": 6,
   "rateLimited": false,
   "kept": 456,
   "dropped": 0,
   "byReason": {},
   "sample": [],
-  "titlesUpdated": [
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/photography-light-review-kf-pl60b",
-      "from": "K&F Concept PL-60B Review: Portable Fill Light on a Real Shoot",
-      "to": "K&F Concept PL-60B Photography Light Review: Field Test"
-    }
-  ],
+  "titlesUpdated": [],
   "pagesMaster": {
     "removed": [],
     "dryRun": false

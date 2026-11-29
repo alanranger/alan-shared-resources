@@ -1,11 +1,13 @@
 {
   "feedUrls": 60,
   "sitemapUrls": 499,
-  "candidates": 35,
-  "checked": 0,
+  "candidates": 36,
+  "checked": 1,
   "rateLimited": false,
-  "added": 0,
-  "addedUrls": [],
+  "added": 1,
+  "addedUrls": [
+    "https://www.alanranger.com/blog-on-photography/photography-light-review-kf-pl60b"
+  ],
   "titlesFilled": [],
   "skipped": []
 }

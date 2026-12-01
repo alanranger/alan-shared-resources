@@ -2,51 +2,10 @@
   "feedUrls": 60,
   "sitemapUrls": 500,
   "candidates": 35,
-  "checked": 10,
+  "checked": 0,
   "rateLimited": false,
   "added": 0,
   "addedUrls": [],
   "titlesFilled": [],
-  "skipped": [
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/street-photography-guide",
-      "reason": "noindex"
-    },
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/still-life-photography-guide",
-      "reason": "noindex"
-    },
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/product-photography-guide",
-      "reason": "noindex"
-    },
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/portrait-photography-guide",
-      "reason": "noindex"
-    },
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/minimalist-photography-guide",
-      "reason": "noindex"
-    },
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/macro-photography-guide",
-      "reason": "noindex"
-    },
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/long-exposure-photography-guide",
-      "reason": "noindex"
-    },
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/landscape-photography-guide",
-      "reason": "noindex"
-    },
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/black-and-white-photography-guide",
-      "reason": "noindex"
-    },
-    {
-      "url": "https://www.alanranger.com/blog-on-photography/architecture-photography-guide-checklist",
-      "reason": "noindex"
-    }
-  ]
+  "skipped": []
 }

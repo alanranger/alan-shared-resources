@@ -1,13 +1,19 @@
 {
   "total": 456,
-  "checked": 23,
-  "due": 23,
+  "checked": 25,
+  "due": 25,
   "rateLimited": false,
   "kept": 456,
   "dropped": 0,
   "byReason": {},
   "sample": [],
-  "titlesUpdated": [],
+  "titlesUpdated": [
+    {
+      "url": "https://www.alanranger.com/photographic-workshops-near-me/norfolk-photography-workshop",
+      "from": "Norfolk Photography Workshop | Cromer to Hunstanton",
+      "to": "Norfolk Photography Workshop | Norfolk Coastal Weekend"
+    }
+  ],
   "pagesMaster": {
     "removed": [],
     "dryRun": false

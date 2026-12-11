@@ -1,14 +1,19 @@
 {
-  "generatedAt": "2026-12-02T23:05:34.623Z",
+  "generatedAt": "2026-12-10T18:57:02.038Z",
   "hashVersion": 3,
   "posts": {
+    "https://www.alanranger.com/blog-on-photography/honest-photography-judgement": {
+      "updatedOn": 1796922627455,
+      "bodyHash": "2b06dab83763cd81",
+      "metaHash": "a10da77e7fc2049f"
+    },
     "https://www.alanranger.com/blog-on-photography/photography-light-review-kf-pl60b": {
       "updatedOn": 1795936119087,
       "bodyHash": "01d17385a0c95939",
       "metaHash": "70851c0f494fcb49"
     },
     "https://www.alanranger.com/blog-on-photography/return-to-your-photography-locations": {
-      "updatedOn": 1794911139069,
+      "updatedOn": 1796921038096,
       "bodyHash": "98401388549a6dfc",
       "metaHash": "69b380c0c989f86d"
     },

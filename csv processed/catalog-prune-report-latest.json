@@ -1,16 +1,16 @@
 {
   "dryRun": false,
-  "checked": 0,
-  "due": 0,
+  "checked": 1,
+  "due": 1,
   "rateLimited": false,
-  "kept": 396,
+  "kept": 397,
   "dropped": 0,
   "byReason": {},
   "files": [
     {
       "file": "01-blog-posts.csv",
-      "total": 317,
-      "kept": 317,
+      "total": 318,
+      "kept": 318,
       "dropped": 0
     },
     {

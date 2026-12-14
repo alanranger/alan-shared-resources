@@ -1,11 +1,14 @@
 {
   "feedUrls": 60,
-  "sitemapUrls": 502,
-  "candidates": 35,
-  "checked": 0,
+  "sitemapUrls": 504,
+  "candidates": 37,
+  "checked": 2,
   "rateLimited": false,
-  "added": 0,
-  "addedUrls": [],
+  "added": 2,
+  "addedUrls": [
+    "https://www.alanranger.com/photographic-workshops-near-me/landscape-photography-snowdonia-workshop",
+    "https://www.alanranger.com/photo-workshops-uk/landscape-photography-snowdonia-workshops"
+  ],
   "titlesFilled": [],
   "skipped": []
 }

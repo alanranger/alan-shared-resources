@@ -10,6 +10,6 @@
   "titlesUpdated": [],
   "pagesMaster": {
     "removed": [],
-    "dryRun": false
+    "error": "fetch failed"
   }
 }

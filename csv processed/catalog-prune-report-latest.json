@@ -1,9 +1,9 @@
 {
   "dryRun": false,
-  "checked": 0,
-  "due": 0,
+  "checked": 1,
+  "due": 1,
   "rateLimited": false,
-  "kept": 397,
+  "kept": 398,
   "dropped": 0,
   "byReason": {},
   "files": [
@@ -21,8 +21,8 @@
     },
     {
       "file": "05-photo-workshops-uk-landscape.csv",
-      "total": 24,
-      "kept": 24,
+      "total": 25,
+      "kept": 25,
       "dropped": 0
     },
     {

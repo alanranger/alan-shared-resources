@@ -1,3 +1,9 @@
 {
-  "photo-critique-online": []
+  "free-online-photography-course": [
+    {
+      "page": "free-online-photography-course",
+      "field": "aggregateRating, review",
+      "source": "review DB (4 rated)"
+    }
+  ]
 }

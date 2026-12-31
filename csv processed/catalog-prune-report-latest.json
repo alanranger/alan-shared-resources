@@ -1,7 +1,7 @@
 {
   "dryRun": false,
-  "checked": 10,
-  "due": 10,
+  "checked": 0,
+  "due": 0,
   "rateLimited": false,
   "kept": 398,
   "dropped": 0,

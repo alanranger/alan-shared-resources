@@ -7,7 +7,13 @@
   "dropped": 0,
   "byReason": {},
   "sample": [],
-  "titlesUpdated": [],
+  "titlesUpdated": [
+    {
+      "url": "https://www.alanranger.com/blog-on-photography/how-much-do-photographers-earn",
+      "from": "How Much Do Photographers Earn: 2025 Industry Report UK",
+      "to": "How Much Do Photographers Earn: 2027 Industry Report UK"
+    }
+  ],
   "pagesMaster": {
     "removed": [],
     "dryRun": false

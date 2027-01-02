@@ -7,7 +7,28 @@
   "dropped": 0,
   "byReason": {},
   "sample": [],
-  "titlesUpdated": [],
+  "titlesUpdated": [
+    {
+      "url": "https://www.alanranger.com/blog-on-photography/autumn-arboretum-photography-uk-guide",
+      "from": "Autumn Arboretum & Garden Photography: A UK Guide 2026",
+      "to": "Autumn Arboretum & Garden Photography: A UK Guide 2027"
+    },
+    {
+      "url": "https://www.alanranger.com/blog-on-photography/best-cameras-for-beginners",
+      "from": "Best Cameras for Beginners: Top Picks & Reviews for 2026",
+      "to": "Best Cameras for Beginners: Top Picks & Reviews for 2027"
+    },
+    {
+      "url": "https://www.alanranger.com/blog-on-photography/best-way-to-learn-photography-2026",
+      "from": "Best Way to Learn Photography in 2026 - Lessons Guide",
+      "to": "Best Way to Learn Photography in 2027 - Lessons Guide"
+    },
+    {
+      "url": "https://www.alanranger.com/blog-on-photography/black-and-white-when-to-convert",
+      "from": "Black & White Photography: When to Convert and Why 2026",
+      "to": "Black & White Photography: When to Convert and Why 2027"
+    }
+  ],
   "pagesMaster": {
     "removed": [],
     "dryRun": false
